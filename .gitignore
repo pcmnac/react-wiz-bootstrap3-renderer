@@ -1,7 +1,13 @@
-docs/build/
+node_modules/
 dist-es6/
 dist-modules/
-node_modules/
 coverage/
-npm-debug.log
+npm-debug.log*
 .eslintcache
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+*.swp
+.DS_Store
