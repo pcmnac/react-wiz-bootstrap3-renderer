@@ -1,0 +1,22 @@
+{
+  "env": {
+    "es6": {
+      "presets": [
+        [
+          "@babel/preset-env",
+          { "modules": false, "targets": { "esmodules": true } }
+        ],
+        ["@babel/preset-react", { "runtime": "classic" }]
+      ]
+    },
+    "modules": {
+      "presets": [
+        [
+          "@babel/preset-env",
+          { "modules": "commonjs", "targets": { "esmodules": true } }
+        ],
+        ["@babel/preset-react", { "runtime": "classic" }]
+      ]
+    }
+  }
+}
