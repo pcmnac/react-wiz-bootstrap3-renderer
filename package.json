@@ -25,14 +25,14 @@
     "prepublishOnly": "npm run check"
   },
   "devDependencies": {
-    "@babel/cli": "8.1.5",
-    "@babel/core": "8.1.5",
+    "@babel/cli": "8.1.7",
+    "@babel/core": "8.1.7",
     "@babel/preset-env": "8.1.5",
     "@babel/preset-react": "8.1.5",
     "@eslint/js": "9.39.5",
     "cross-env": "10.1.0",
     "eslint": "9.39.5",
-    "eslint-config-prettier": "10.1.9",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-react": "7.37.5",
     "globals": "17.15.0",
     "lodash": "4.18.1",
